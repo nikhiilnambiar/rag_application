@@ -1,0 +1,87 @@
+
+Alphabet Inc.
+Googleplex, home to Alphabet Inc. in Mountain View, California
+Company type
+	Public
+Traded as
+	
+
+        Nasdaq: GOOGL (Class A)
+        Nasdaq: GOOG (Class C)
+        Nasdaq-100 components (A & C)
+        S&P 100 components (A & C)
+        S&P 500 components (A & C)
+
+ISIN	
+
+    US02079K3059
+    US02079K1079
+
+Industry	Information technology
+Founded	October 2, 2015; 10 years ago
+Founders	
+
+    Larry Page
+    Sergey Brin
+
+Headquarters	Googleplex, Mountain View, California
+, United States
+Area served
+	Worldwide
+Key people
+	
+
+    John L. Hennessy (Chairman)
+    Sundar Pichai (CEO)
+    Ruth Porat (President and CIO)
+    Anat Ashkenazi (CFO)
+
+Revenue	Increase US$402.836 billion (2025)
+Operating income
+	Increase US$129.039 billion (2025)
+Net income
+	Increase US$132.170 billion (2025)
+Total assets	Increase US$595.281 billion (2025)
+Total equity	Increase US$415.265 billion (2025)
+Number of employees
+	194,668 (Mar. 2026)
+Subsidiaries	
+
+    Calico
+    CapitalG
+    Google
+    Google DeepMind
+    Google Fiber
+    GV
+    Isomorphic Labs
+    Verily
+    Waymo
+    Wing
+    Wiz
+
+Website	abc.xyz
+Footnotes / references
+[1]
+
+Alphabet Inc. is an American multinational technology conglomerate holding company headquartered in Mountain View, California. It was created through a restructuring of Google on October 2, 2015,[2] and became the parent holding company of Google and several former Google subsidiaries.[3][4][5] Alphabet is listed on the large-cap section of the Nasdaq under the ticker symbols GOOGL and GOOG; both classes of stock are components of major stock market indices such as the S&P 500 and Nasdaq-100. Alphabet has been described as a Big Tech company.
+
+The establishment of Alphabet Inc. was prompted by a desire to make the core Google business "cleaner and more accountable" while allowing greater autonomy to group companies that operate in businesses other than Internet services.[4][6] Founders Larry Page and Sergey Brin announced their resignation from their executive posts in December 2019, with the CEO role to be filled by Sundar Pichai, who is also the CEO of Google. Page and Brin remain employees, board members, and controlling shareholders of Alphabet Inc.[7]
+
+Alphabet Inc. has faced numerous legal and ethical controversies, including a 2017 lawsuit against Uber over stolen self-driving technology, a 2020 privacy settlement over Google+ data exposure, and multiple antitrust actions from the United States, France, and Japan. It has also been accused of labor law violations related to worker organizing and was forced to file for bankruptcy in Russia after its bank account was seized in 2022. In 2023, the company was widely criticized for mass layoffs that impacted 12,000 employees, many of whom discovered their termination only upon losing account access.
+History
+
+On August 11, 2015, Google announced plans to create a new public holding company, Alphabet Inc. Google co-founder and CEO Larry Page made this announcement in a blog post on Google's official blog.[8] Alphabet was created to restructure Google by moving subsidiaries from Google to Alphabet, thus narrowing Google's scope. The new holding company would consist of Google as well as other businesses including X Development, Calico, Nest, Verily, Fiber, CapitalG, and GV.[9][10][11] Sundar Pichai, the company's Product Chief, became the new chief executive officer of Google, replacing Page, who transitioned to the role of running Alphabet, along with co-founder Sergey Brin.[12][13] Alphabet is the world's second-largest technology company by revenue, after Nvidia, the largest technology company by profit, and the world's most valuable companies.[14][15]
+
+In his announcement, Page stated that the planned holding company would allow for "more management scale, as we can run things independently that aren't very related" to Google. He clarified that, as a result of the new holding company, Google would be "a bit slimmed down, with the companies that are pretty far afield of our main internet products contained in Alphabet instead".[16] He further stated that the motivation behind the reorganization is to make Google "cleaner and more accountable and better" and that he wanted to improve "the transparency and oversight of what we're doing".[4][6]
+
+Former executive Eric Schmidt revealed in the conference in 2017 the inspiration for this structure came from Warren Buffett and his management structure of Berkshire Hathaway a decade ago.[17] Schmidt said he encouraged Page and Brin to meet with Buffett in Omaha to see how Berkshire Hathaway was a holding company made of subsidiaries with strong CEOs who were trusted to run their businesses.[17]
+
+Before it became a subsidiary of Alphabet, Google Inc. was first structured as the owner of Alphabet.[18] The roles were reversed after a placeholder subsidiary was created for the ownership of Alphabet, at which point the newly formed subsidiary was merged with Google. Google's stock was then converted to Alphabet's stock. Under the Delaware General Corporation Law (where Alphabet is incorporated), a holding company reorganization such as this can be done without a vote of shareholders, as this reorganization was.[19] The restructuring process was completed on October 2, 2015.[2] Alphabet retains Google Inc.'s stock price history and continues to trade under Google Inc.'s former ticker symbols "GOOG" and "GOOGL".[20]
+
+On December 3, 2019, Page and Brin jointly announced that they would step down from their respective roles, remaining as employees and still the majority vote on the board of directors. Sundar Pichai, the CEO of Google, assumed the CEO role at Alphabet while retaining the same at Google.[21] The firm completed a stock split in mid-2022.[22] On January 20, 2023, Pichai wrote a letter to all employees announcing that the company would be laying off about 12,000 jobs, or 6% of its global workforce. In the letter, Pichai wrote, "Over the past two years we've seen periods of dramatic growth. To match and fuel that growth, we hired for a different economic reality than the one we face today."[23]
+
+In January 2024, Waymo, the autonomous driving division of Alphabet Inc., which operates extensively in San Francisco, filed an application with the California Public Utilities Commission to expand service in Los Angeles. Such a license would allow the company to make full use of its fleet in the city instead of test drives by invitation.[24] In August 2024, following the lawsuit filed by the United States Department of Justice in 2020, a United States district court found Alphabet guilty of violating anti-trust law. This marked the first anti-trust ruling against a U.S. company in 24 years. Alphabet has appealed the ruling.[25]
+
+On 10 December 2024, Alphabet's shares rose about 5% after the company unveiled its new quantum computing chip, Willow. The chip solved a complex problem in five minutes, a task that would take a classical computer longer than the age of the universe. Willow reduces error rates in quantum computing and can correct them in real time. Alphabet's stock was up 25% for the year, marking its best day since April 2024.[26] On 15 September 2025, Alphabet became the fourth company—trailing Nvidia, Microsoft, and Apple—to top $3 trillion in market cap.[27] At the time, shares were up more than 32% for the year amid optimism for AI adoption and a more-favorable-than-expected antitrust ruling that did not require the company to divest its Chrome browser platform.[28]
+
+According to an analysis by Bridgewater Associates, Alphabet, along with Amazon, Meta and Microsoft are expected to collectively invest about $650 billion to scale up AI-related infrastructure in 2026.[29] 
